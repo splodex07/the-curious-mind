@@ -1,12 +1,8 @@
-/* ==========================================================================
-   THE CURIOUS MIND — catalogue data (single source of truth)
-   Add or edit books here. Everything on the page is rendered from this list.
 
-   - coverImage: original first-page cover artwork extracted from each PDF.
-   - price:      displayed catalogue price in INR.
-   - filter:     must match a data-filter value in index.html.
-   - theme:      "blue" or "gold" (placeholder cover colour only).
+/* ==========================================================================
+   THE CURIOUS MIND — catalogue data
    ========================================================================== */
+
 window.TCM = window.TCM || {};
 
 TCM.catalog = [
@@ -30,6 +26,7 @@ TCM.catalog = [
     coverImage: "assets/covers/your-body.jpg",
     pdfUrl: "assets/books/your-body-is-hiding-100-amazing-secrets.pdf"
   },
+
   {
     id: "brain",
     index: "02",
@@ -50,6 +47,7 @@ TCM.catalog = [
     coverImage: "assets/covers/your-brain.jpg",
     pdfUrl: "assets/books/your-brain-is-playing-tricks-on-you.pdf"
   },
+
   {
     id: "noticing",
     index: "03",
@@ -69,5 +67,26 @@ TCM.catalog = [
     price: 250,
     coverImage: "assets/covers/art-of-noticing.jpg",
     pdfUrl: "assets/books/the-art-of-noticing.pdf"
+  },
+
+  {
+    id: "the-11-11-club",
+    index: "04",
+    filter: "curiosity",
+    theme: "gold",
+    category: "MYSTERY & SUSPENSE",
+    title: "The 11:11 Club",
+    titleLines: ["THE 11:11", "CLUB"],
+    accentLine: 1,
+    teaser: "They thought it was just a reunion. Someone had planned it all.",
+    description: "Thirteen years after their school days, former classmates receive an unexpected reunion invitation. But what begins as a gathering soon turns into a mystery filled with secrets, unsettling tasks and a past that refuses to stay buried. As the truth slowly comes into focus, everyone must confront the question: who planned it all, and why?",
+    bullets: [
+      "A suspenseful school-reunion mystery",
+      "Secrets, unexpected twists and eleven major challenges",
+      "A Hinglish edition of The 11:11 Club"
+    ],
+    price: 350,
+    coverImage: "assets/covers/The 11_11 Club Mystery Poster.png",
+    pdfUrl: "assets/books/THE_11_11_CLUB_Hinglish_Final_A5_Reformatted.pdf"
   }
 ];
